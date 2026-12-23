@@ -102,4 +102,14 @@ Rui Zhou, Frank Colin Moser, **Yinan Feng**, Mingzhou Jin, Bo Zou\
 *International Journal of Hydrogen Energy*, 215, 153889 (2026).\
 [DOI: 10.1016/j.ijhydene.2026.153889](https://doi.org/10.1016/j.ijhydene.2026.153889)
 
+**Detecting the spatial mismatch of water resources and grain planting pattern changes in China based on satellite data**\
+**Yinan Feng**, Jieyong Wang\
+*Frontiers in Environmental Science*, 10, 904779 (2022).\
+[DOI: 10.3389/fenvs.2022.904779](https://doi.org/10.3389/fenvs.2022.904779)
+
+**Mapping fine-scale human disturbances in a working landscape with Landsat time series on Google Earth Engine**\
+Tongxi Hu, Elizabeth Myers Toman, Gang Chen, Gang Shao, Yuyu Zhou, Yang Li, Kaiguang Zhao, **Yinan Feng**\
+*ISPRS Journal of Photogrammetry and Remote Sensing*, 176, 250–261 (2021).\
+[DOI: 10.1016/j.isprsjprs.2021.04.008](https://doi.org/10.1016/j.isprsjprs.2021.04.008)
+
 [All publications](/publications/)
