@@ -1,7 +1,7 @@
 ---
 title: "CV & Resume"
 slug: "cv"
-lastmod: 2026-10-28
+lastmod: 2026-12-23
 menu:
     main:
         name: "CV & Resume"
@@ -13,7 +13,7 @@ comments: false
 
 [Download CV (PDF)](/files/Yinan_Feng_CV_2026.pdf) · [Download one-page resume (PDF)](/files/Yinan_Feng_Resume_2026.pdf)
 
-Updated October 2026. The PDF CV retains its original two-page layout.
+Updated December 2026. The PDF CV retains its original two-page layout.
 
 # Education
 
@@ -91,6 +91,11 @@ _School of Chemical & Environmental Engineering_\
   > Inventing a method for correcting PM 2.5 sensors based on linear regression algorithm. Based on accurate data received from PM 2.5 monitoring station near the proximity of the PM 2.5 sensor, the method uses linear regression algorithm to correct the PM 2.5 output value of the sensor, making the output value of the sensor consistent with the accurate value of PM 2.5 from the monitoring station, and therefore achieving the purpose of making the PM 2.5 sensor more accurate and reliable. Published at Australia International Patent, Publication Number:2018100221
 
 # Publications
+
+**US Building Footprint (USBF) Dataset: Revisions to GlobalBuildingAtlas Across the Contiguous United States Using Aerial Imagery and LiDAR Data**\
+**Yinan Feng**, Qiusheng Wu, Yingkui Li, Liem Tran\
+*Data*, 12(1), 4 (2027). Published online December 23, 2026.\
+[Article](https://www.mdpi.com/2306-5729/12/1/4) · DOI: 10.3390/data0004732032 (registration pending)
 
 **Hydrogen logistics network design for hydrogen fuel cell electric long-haul trucks**\
 Rui Zhou, Frank Colin Moser, **Yinan Feng**, Mingzhou Jin, Bo Zou\

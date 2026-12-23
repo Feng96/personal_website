@@ -3,12 +3,12 @@ title: "US Building Footprint (USBF)"
 description: "Open building footprints, traceable geometry refinement, and a browser workspace for exploring the built environment."
 slug: "usbf"
 date: 2026-10-28
-lastmod: 2026-10-28
+lastmod: 2026-12-23
 image: "usbf-boundaries.png"
 comments: false
 ---
 
-[Explore the map](https://feng96.github.io/USBF_site/) · [Download data](https://source.coop/opengeos/us-buildings) · [Reproducible code](https://github.com/Feng96/USBF_src) · [Research Daily](https://feng96.github.io/research-daily/)
+[Explore the map](https://feng96.github.io/USBF_site/) · [Download data](https://source.coop/opengeos/us-buildings) · [Reproducible code](https://github.com/Feng96/USBF_src) · [Published article](https://www.mdpi.com/2306-5729/12/1/4) · [Research Daily](https://feng96.github.io/research-daily/)
 
 I develop **USBF**, a building-footprint dataset and processing workflow that brings together aerial imagery, elevation, and existing building inventories. The goal is to make local geometry changes inspectable while preserving useful information from the source data.
 

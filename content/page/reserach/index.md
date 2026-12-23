@@ -1,6 +1,6 @@
 ---
 title: Research
-lastmod: 2026-10-28
+lastmod: 2026-12-23
 menu:
     main:
         weight: 2
@@ -19,7 +19,7 @@ I use **remote sensing, GeoAI, and geospatial analysis** to study the built envi
 
 *Local boundary proposals from the September 2026 research version; the methods post reports the corresponding evaluation.*
 
-[Project overview](/projects/usbf/) · [Dataset](https://source.coop/opengeos/us-buildings) · [Code](https://github.com/Feng96/USBF_src) · [Methods and experiments](/p/building-footprint-extraction/)
+[Published article](https://www.mdpi.com/2306-5729/12/1/4) · [Project overview](/projects/usbf/) · [Dataset](https://source.coop/opengeos/us-buildings) · [Code](https://github.com/Feng96/USBF_src) · [Methods and experiments](/p/building-footprint-extraction/)
 
 ## Geospatial tools: US Buildings
 
