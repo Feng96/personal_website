@@ -47,7 +47,7 @@ Tongxi Hu, Elizabeth Myers Toman, Gang Chen, Gang Shao, Yuyu Zhou, Yang Li, Kaig
 # Data & software
 
 **US Building Footprint (USBF)** — Open building-footprint data with source attributes and geometry provenance. The published six-state update contains 25.1 million buildings.\
-[Dataset](https://source.coop/opengeos/us-buildings) · [Project overview](/projects/usbf/) · [Reproducible workflow](https://github.com/Feng96/USBF_src)
+[Dataset](https://source.coop/opengeos/us-buildings) · [Project overview](/projects/usbf/) · [USBF Website](https://feng96.github.io/USBF_site/)
 
 **US Buildings** — Browser GIS for footprint and height exploration, comparison datasets, local imports, and map/data export.\
 [Website](https://feng96.github.io/USBF_site/) · [Source](https://github.com/Feng96/USBF_site)
