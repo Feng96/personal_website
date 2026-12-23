@@ -43,6 +43,13 @@ _School of Chemical & Environmental Engineering_\
 
 ---
 
+# Employment
+
+**University of Tennessee, Knoxville**
+
+- Graduate Teaching Assistant | Jan 1, 2025 – Present
+- Graduate Research Assistant | Jan 1, 2023 – Dec 31, 2024
+
 # Research & Intern
 
 - **US Building Footprint (USBF) — Data and research**\
@@ -55,7 +62,7 @@ _School of Chemical & Environmental Engineering_\
   [Open website](https://feng96.github.io/USBF_site/)
 
 
-- **Intern at Oak Ridge National Laboratory (ORNL)**\
+- **Graduate Research Assistant at Oak Ridge National Laboratory (ORNL)**\
   _May 2025 – Aug 2025_\
   At the NBEM Group, Oak Ridge National Laboratory\
   > - Integrated and standardized multiple building footprint datasets into the AutoBEM (Automatic Building Energy Modeling) input format. Analyzed how variations in building footprints affect energy simulation results at both the city and individual building levels. Found that electricity consumption correlates strongly with footprint area, while natural gas consumption is more sensitive to footprint complexity and building type.\
