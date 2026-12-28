@@ -19,7 +19,7 @@ comments: false
 **US Building Footprint (USBF) Dataset: Revisions to GlobalBuildingAtlas Across the Contiguous United States Using Aerial Imagery and LiDAR Data**\
 **Yinan Feng**, Qiusheng Wu, Yingkui Li, Liem Tran\
 *Data*, 12(1), 4 (2027). Published online December 23, 2026.\
-[Article](https://www.mdpi.com/2306-5729/12/1/4) · DOI: 10.3390/data0004732032 (registration pending)
+[Article](https://www.mdpi.com/2306-5729/12/1/4) · [DOI: 10.3390/data0004732032](https://doi.org/10.3390/data0004732032)
 
 ## 2026
 
